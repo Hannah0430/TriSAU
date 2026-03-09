@@ -1,0 +1,114 @@
+2026-03-08 20:48:32,165 - TriSAU - INFO - ### model configuration ###
+2026-03-08 20:48:32,165 - TriSAU - INFO - training.set=./dataset/amazon-book/train.txt
+2026-03-08 20:48:32,165 - TriSAU - INFO - test.set=./dataset/amazon-book/test.txt
+2026-03-08 20:48:32,165 - TriSAU - INFO - model={'name': 'TriSAU', 'type': 'graph'}
+2026-03-08 20:48:32,165 - TriSAU - INFO - item.ranking.topN=[20]
+2026-03-08 20:48:32,165 - TriSAU - INFO - embedding.size=64
+2026-03-08 20:48:32,165 - TriSAU - INFO - max.epoch=100
+2026-03-08 20:48:32,165 - TriSAU - INFO - batch.size=2048
+2026-03-08 20:48:32,165 - TriSAU - INFO - learning.rate=0.001
+2026-03-08 20:48:32,165 - TriSAU - INFO - reg.lambda=0.0001
+2026-03-08 20:48:32,165 - TriSAU - INFO - TriSAU={'initial_embedding': 1, 'unique': 1, 'n_layers': 1, 'gamma': 10.0, 'sim_user': 1, 'sim_item': 3, 'beta': 1.0}
+2026-03-08 20:48:32,165 - TriSAU - INFO - output=./results/
+2026-03-08 20:50:22,767 - TriSAU - INFO - Epoch: 1, Hit Ratio: 0.03038, Precision: 0.01741, Recall: 0.04164, NDCG: 0.03417
+2026-03-08 20:52:08,476 - TriSAU - INFO - Epoch: 2, Hit Ratio: 0.03535, Precision: 0.02026, Recall: 0.04923, NDCG: 0.04023
+2026-03-08 20:53:55,541 - TriSAU - INFO - Epoch: 3, Hit Ratio: 0.03758, Precision: 0.02154, Recall: 0.05254, NDCG: 0.04271
+2026-03-08 20:55:42,603 - TriSAU - INFO - Epoch: 4, Hit Ratio: 0.0386, Precision: 0.02212, Recall: 0.05418, NDCG: 0.04402
+2026-03-08 20:57:29,309 - TriSAU - INFO - Epoch: 5, Hit Ratio: 0.03948, Precision: 0.02263, Recall: 0.05539, NDCG: 0.04495
+2026-03-08 20:59:15,299 - TriSAU - INFO - Epoch: 6, Hit Ratio: 0.04021, Precision: 0.02305, Recall: 0.0564, NDCG: 0.04568
+2026-03-08 21:00:59,914 - TriSAU - INFO - Epoch: 7, Hit Ratio: 0.04053, Precision: 0.02323, Recall: 0.05688, NDCG: 0.04591
+2026-03-08 21:02:47,785 - TriSAU - INFO - Epoch: 8, Hit Ratio: 0.04094, Precision: 0.02347, Recall: 0.05742, NDCG: 0.04624
+2026-03-08 21:04:35,357 - TriSAU - INFO - Epoch: 9, Hit Ratio: 0.04112, Precision: 0.02357, Recall: 0.05753, NDCG: 0.04653
+2026-03-08 21:06:24,166 - TriSAU - INFO - Epoch: 10, Hit Ratio: 0.0412, Precision: 0.02361, Recall: 0.05759, NDCG: 0.04662
+2026-03-08 21:08:11,854 - TriSAU - INFO - Epoch: 11, Hit Ratio: 0.04136, Precision: 0.0237, Recall: 0.05782, NDCG: 0.04676
+2026-03-08 21:09:59,640 - TriSAU - INFO - Epoch: 12, Hit Ratio: 0.04152, Precision: 0.0238, Recall: 0.05799, NDCG: 0.04693
+2026-03-08 21:11:44,252 - TriSAU - INFO - Epoch: 13, Hit Ratio: 0.04146, Precision: 0.02376, Recall: 0.05784, NDCG: 0.04681
+2026-03-08 21:13:30,967 - TriSAU - INFO - Epoch: 14, Hit Ratio: 0.04152, Precision: 0.0238, Recall: 0.05792, NDCG: 0.04684
+2026-03-08 21:15:18,020 - TriSAU - INFO - Epoch: 15, Hit Ratio: 0.0416, Precision: 0.02384, Recall: 0.05805, NDCG: 0.04702
+2026-03-08 21:17:01,693 - TriSAU - INFO - Epoch: 16, Hit Ratio: 0.0417, Precision: 0.0239, Recall: 0.05809, NDCG: 0.04712
+2026-03-08 21:18:44,697 - TriSAU - INFO - Epoch: 17, Hit Ratio: 0.04188, Precision: 0.024, Recall: 0.05843, NDCG: 0.04733
+2026-03-08 21:20:28,218 - TriSAU - INFO - Epoch: 18, Hit Ratio: 0.04184, Precision: 0.02398, Recall: 0.05835, NDCG: 0.04724
+2026-03-08 21:22:12,416 - TriSAU - INFO - Epoch: 19, Hit Ratio: 0.04195, Precision: 0.02404, Recall: 0.05851, NDCG: 0.04729
+2026-03-08 21:23:56,696 - TriSAU - INFO - Epoch: 20, Hit Ratio: 0.04213, Precision: 0.02415, Recall: 0.05871, NDCG: 0.04748
+2026-03-08 21:25:42,436 - TriSAU - INFO - Epoch: 21, Hit Ratio: 0.04204, Precision: 0.0241, Recall: 0.05873, NDCG: 0.04746
+2026-03-08 21:27:24,313 - TriSAU - INFO - Epoch: 22, Hit Ratio: 0.0422, Precision: 0.02419, Recall: 0.05892, NDCG: 0.04753
+2026-03-08 21:29:13,461 - TriSAU - INFO - Epoch: 23, Hit Ratio: 0.04219, Precision: 0.02418, Recall: 0.05892, NDCG: 0.04759
+2026-03-08 21:30:57,141 - TriSAU - INFO - Epoch: 24, Hit Ratio: 0.04221, Precision: 0.02419, Recall: 0.05885, NDCG: 0.04756
+2026-03-08 21:32:45,582 - TriSAU - INFO - Epoch: 25, Hit Ratio: 0.04219, Precision: 0.02418, Recall: 0.05884, NDCG: 0.04758
+2026-03-08 21:34:33,334 - TriSAU - INFO - Epoch: 26, Hit Ratio: 0.04225, Precision: 0.02422, Recall: 0.05894, NDCG: 0.04769
+2026-03-08 21:36:22,920 - TriSAU - INFO - Epoch: 27, Hit Ratio: 0.0422, Precision: 0.02419, Recall: 0.05882, NDCG: 0.04762
+2026-03-08 21:38:12,871 - TriSAU - INFO - Epoch: 28, Hit Ratio: 0.04232, Precision: 0.02426, Recall: 0.05898, NDCG: 0.04776
+2026-03-08 21:40:00,654 - TriSAU - INFO - Epoch: 29, Hit Ratio: 0.0424, Precision: 0.0243, Recall: 0.05905, NDCG: 0.04773
+2026-03-08 21:41:48,195 - TriSAU - INFO - Epoch: 30, Hit Ratio: 0.0425, Precision: 0.02436, Recall: 0.05927, NDCG: 0.0478
+2026-03-08 21:43:33,877 - TriSAU - INFO - Epoch: 31, Hit Ratio: 0.04237, Precision: 0.02428, Recall: 0.05905, NDCG: 0.04774
+2026-03-08 21:45:17,958 - TriSAU - INFO - Epoch: 32, Hit Ratio: 0.04253, Precision: 0.02438, Recall: 0.05929, NDCG: 0.04787
+2026-03-08 21:47:01,885 - TriSAU - INFO - Epoch: 33, Hit Ratio: 0.04251, Precision: 0.02437, Recall: 0.05917, NDCG: 0.04772
+2026-03-08 21:48:43,803 - TriSAU - INFO - Epoch: 34, Hit Ratio: 0.0425, Precision: 0.02436, Recall: 0.05915, NDCG: 0.04781
+2026-03-08 21:50:30,319 - TriSAU - INFO - Epoch: 35, Hit Ratio: 0.04251, Precision: 0.02436, Recall: 0.05916, NDCG: 0.04783
+2026-03-08 21:52:13,314 - TriSAU - INFO - Epoch: 36, Hit Ratio: 0.04244, Precision: 0.02433, Recall: 0.05908, NDCG: 0.04775
+2026-03-08 21:53:57,082 - TriSAU - INFO - Epoch: 37, Hit Ratio: 0.04266, Precision: 0.02445, Recall: 0.05926, NDCG: 0.04795
+2026-03-08 21:55:39,943 - TriSAU - INFO - Epoch: 38, Hit Ratio: 0.04253, Precision: 0.02437, Recall: 0.05906, NDCG: 0.04784
+2026-03-08 21:57:23,913 - TriSAU - INFO - Epoch: 39, Hit Ratio: 0.04261, Precision: 0.02442, Recall: 0.05916, NDCG: 0.04789
+2026-03-08 21:59:09,174 - TriSAU - INFO - Epoch: 40, Hit Ratio: 0.04246, Precision: 0.02434, Recall: 0.05898, NDCG: 0.04778
+2026-03-08 22:00:53,526 - TriSAU - INFO - Epoch: 41, Hit Ratio: 0.04248, Precision: 0.02434, Recall: 0.05911, NDCG: 0.04789
+2026-03-08 22:02:36,763 - TriSAU - INFO - Epoch: 42, Hit Ratio: 0.04251, Precision: 0.02436, Recall: 0.05913, NDCG: 0.04784
+2026-03-08 22:04:24,768 - TriSAU - INFO - Epoch: 43, Hit Ratio: 0.04251, Precision: 0.02436, Recall: 0.05912, NDCG: 0.04792
+2026-03-08 22:06:11,939 - TriSAU - INFO - Epoch: 44, Hit Ratio: 0.04257, Precision: 0.0244, Recall: 0.05926, NDCG: 0.04795
+2026-03-08 22:08:00,428 - TriSAU - INFO - Epoch: 45, Hit Ratio: 0.04265, Precision: 0.02444, Recall: 0.05928, NDCG: 0.04792
+2026-03-08 22:09:46,977 - TriSAU - INFO - Epoch: 46, Hit Ratio: 0.04247, Precision: 0.02434, Recall: 0.05905, NDCG: 0.04786
+2026-03-08 22:11:34,991 - TriSAU - INFO - Epoch: 47, Hit Ratio: 0.04255, Precision: 0.02439, Recall: 0.05912, NDCG: 0.04792
+2026-03-08 22:13:20,785 - TriSAU - INFO - Epoch: 48, Hit Ratio: 0.04264, Precision: 0.02444, Recall: 0.05926, NDCG: 0.04799
+2026-03-08 22:15:06,590 - TriSAU - INFO - Epoch: 49, Hit Ratio: 0.04255, Precision: 0.02439, Recall: 0.05911, NDCG: 0.04791
+2026-03-08 22:16:51,892 - TriSAU - INFO - Epoch: 50, Hit Ratio: 0.0427, Precision: 0.02447, Recall: 0.05928, NDCG: 0.04803
+2026-03-08 22:18:37,452 - TriSAU - INFO - Epoch: 51, Hit Ratio: 0.04259, Precision: 0.02441, Recall: 0.05922, NDCG: 0.04798
+2026-03-08 22:20:21,166 - TriSAU - INFO - Epoch: 52, Hit Ratio: 0.04268, Precision: 0.02446, Recall: 0.0593, NDCG: 0.04805
+2026-03-08 22:22:02,877 - TriSAU - INFO - Epoch: 53, Hit Ratio: 0.04266, Precision: 0.02445, Recall: 0.05924, NDCG: 0.04801
+2026-03-08 22:23:46,505 - TriSAU - INFO - Epoch: 54, Hit Ratio: 0.04259, Precision: 0.02441, Recall: 0.0592, NDCG: 0.04794
+2026-03-08 22:25:31,595 - TriSAU - INFO - Epoch: 55, Hit Ratio: 0.0426, Precision: 0.02442, Recall: 0.05916, NDCG: 0.04794
+2026-03-08 22:27:18,400 - TriSAU - INFO - Epoch: 56, Hit Ratio: 0.04269, Precision: 0.02447, Recall: 0.05926, NDCG: 0.04801
+2026-03-08 22:29:02,383 - TriSAU - INFO - Epoch: 57, Hit Ratio: 0.04263, Precision: 0.02443, Recall: 0.05928, NDCG: 0.04803
+2026-03-08 22:30:48,712 - TriSAU - INFO - Epoch: 58, Hit Ratio: 0.04271, Precision: 0.02448, Recall: 0.05938, NDCG: 0.04801
+2026-03-08 22:32:33,751 - TriSAU - INFO - Epoch: 59, Hit Ratio: 0.0427, Precision: 0.02447, Recall: 0.05939, NDCG: 0.04798
+2026-03-08 22:34:21,949 - TriSAU - INFO - Epoch: 60, Hit Ratio: 0.04265, Precision: 0.02444, Recall: 0.05927, NDCG: 0.048
+2026-03-08 22:36:11,027 - TriSAU - INFO - Epoch: 61, Hit Ratio: 0.04273, Precision: 0.02449, Recall: 0.05947, NDCG: 0.04807
+2026-03-08 22:37:59,281 - TriSAU - INFO - Epoch: 62, Hit Ratio: 0.04264, Precision: 0.02444, Recall: 0.05939, NDCG: 0.04798
+2026-03-08 22:39:47,556 - TriSAU - INFO - Epoch: 63, Hit Ratio: 0.04262, Precision: 0.02442, Recall: 0.05934, NDCG: 0.04804
+2026-03-08 22:41:34,778 - TriSAU - INFO - Epoch: 64, Hit Ratio: 0.04271, Precision: 0.02448, Recall: 0.05942, NDCG: 0.0481
+2026-03-08 22:43:23,867 - TriSAU - INFO - Epoch: 65, Hit Ratio: 0.04266, Precision: 0.02445, Recall: 0.05939, NDCG: 0.04804
+2026-03-08 22:45:11,508 - TriSAU - INFO - Epoch: 66, Hit Ratio: 0.04275, Precision: 0.0245, Recall: 0.05948, NDCG: 0.04814
+2026-03-08 22:46:59,618 - TriSAU - INFO - Epoch: 67, Hit Ratio: 0.04269, Precision: 0.02447, Recall: 0.05946, NDCG: 0.04809
+2026-03-08 22:48:45,256 - TriSAU - INFO - Epoch: 68, Hit Ratio: 0.04265, Precision: 0.02445, Recall: 0.05937, NDCG: 0.048
+2026-03-08 22:50:30,607 - TriSAU - INFO - Epoch: 69, Hit Ratio: 0.04263, Precision: 0.02444, Recall: 0.05935, NDCG: 0.04804
+2026-03-08 22:52:13,664 - TriSAU - INFO - Epoch: 70, Hit Ratio: 0.04274, Precision: 0.0245, Recall: 0.05956, NDCG: 0.04811
+2026-03-08 22:53:54,442 - TriSAU - INFO - Epoch: 71, Hit Ratio: 0.04274, Precision: 0.0245, Recall: 0.05948, NDCG: 0.0481
+2026-03-08 22:55:36,983 - TriSAU - INFO - Epoch: 72, Hit Ratio: 0.04272, Precision: 0.02448, Recall: 0.0596, NDCG: 0.04812
+2026-03-08 22:57:18,212 - TriSAU - INFO - Epoch: 73, Hit Ratio: 0.04276, Precision: 0.02451, Recall: 0.05959, NDCG: 0.04809
+2026-03-08 22:58:59,090 - TriSAU - INFO - Epoch: 74, Hit Ratio: 0.04274, Precision: 0.02449, Recall: 0.05946, NDCG: 0.04804
+2026-03-08 23:00:40,271 - TriSAU - INFO - Epoch: 75, Hit Ratio: 0.04279, Precision: 0.02452, Recall: 0.05955, NDCG: 0.04812
+2026-03-08 23:02:22,020 - TriSAU - INFO - Epoch: 76, Hit Ratio: 0.04269, Precision: 0.02447, Recall: 0.05944, NDCG: 0.04808
+2026-03-08 23:04:02,645 - TriSAU - INFO - Epoch: 77, Hit Ratio: 0.04268, Precision: 0.02446, Recall: 0.05934, NDCG: 0.04802
+2026-03-08 23:05:48,515 - TriSAU - INFO - Epoch: 78, Hit Ratio: 0.04282, Precision: 0.02454, Recall: 0.05951, NDCG: 0.04814
+2026-03-08 23:07:33,053 - TriSAU - INFO - Epoch: 79, Hit Ratio: 0.04282, Precision: 0.02454, Recall: 0.05953, NDCG: 0.04812
+2026-03-08 23:09:15,428 - TriSAU - INFO - Epoch: 80, Hit Ratio: 0.04276, Precision: 0.0245, Recall: 0.05947, NDCG: 0.04809
+2026-03-08 23:11:04,317 - TriSAU - INFO - Epoch: 81, Hit Ratio: 0.04277, Precision: 0.02451, Recall: 0.0595, NDCG: 0.04808
+2026-03-08 23:12:48,050 - TriSAU - INFO - Epoch: 82, Hit Ratio: 0.04277, Precision: 0.02451, Recall: 0.05952, NDCG: 0.0481
+2026-03-08 23:14:29,787 - TriSAU - INFO - Epoch: 83, Hit Ratio: 0.04274, Precision: 0.02449, Recall: 0.05947, NDCG: 0.048
+2026-03-08 23:16:10,326 - TriSAU - INFO - Epoch: 84, Hit Ratio: 0.04273, Precision: 0.02449, Recall: 0.05942, NDCG: 0.04804
+2026-03-08 23:17:50,639 - TriSAU - INFO - Epoch: 85, Hit Ratio: 0.04274, Precision: 0.02449, Recall: 0.05941, NDCG: 0.04801
+2026-03-08 23:19:37,042 - TriSAU - INFO - Epoch: 86, Hit Ratio: 0.04281, Precision: 0.02454, Recall: 0.05953, NDCG: 0.0481
+2026-03-08 23:21:17,919 - TriSAU - INFO - Epoch: 87, Hit Ratio: 0.0429, Precision: 0.02458, Recall: 0.05959, NDCG: 0.04806
+2026-03-08 23:22:59,856 - TriSAU - INFO - Epoch: 88, Hit Ratio: 0.0428, Precision: 0.02453, Recall: 0.05955, NDCG: 0.04808
+2026-03-08 23:24:43,323 - TriSAU - INFO - Epoch: 89, Hit Ratio: 0.0428, Precision: 0.02453, Recall: 0.0595, NDCG: 0.04803
+2026-03-08 23:26:27,211 - TriSAU - INFO - Epoch: 90, Hit Ratio: 0.04286, Precision: 0.02456, Recall: 0.05959, NDCG: 0.04812
+2026-03-08 23:28:10,343 - TriSAU - INFO - Epoch: 91, Hit Ratio: 0.0429, Precision: 0.02459, Recall: 0.05972, NDCG: 0.04811
+2026-03-08 23:29:54,910 - TriSAU - INFO - Epoch: 92, Hit Ratio: 0.04294, Precision: 0.02461, Recall: 0.05967, NDCG: 0.04806
+2026-03-08 23:31:37,732 - TriSAU - INFO - Epoch: 93, Hit Ratio: 0.04297, Precision: 0.02463, Recall: 0.05978, NDCG: 0.04819
+2026-03-08 23:33:26,056 - TriSAU - INFO - Epoch: 94, Hit Ratio: 0.04293, Precision: 0.02461, Recall: 0.05973, NDCG: 0.04815
+2026-03-08 23:35:15,212 - TriSAU - INFO - Epoch: 95, Hit Ratio: 0.0429, Precision: 0.02459, Recall: 0.05966, NDCG: 0.04817
+2026-03-08 23:37:05,609 - TriSAU - INFO - Epoch: 96, Hit Ratio: 0.04284, Precision: 0.02455, Recall: 0.05956, NDCG: 0.04819
+2026-03-08 23:38:54,813 - TriSAU - INFO - Epoch: 97, Hit Ratio: 0.04283, Precision: 0.02455, Recall: 0.05947, NDCG: 0.04813
+2026-03-08 23:40:40,970 - TriSAU - INFO - Epoch: 98, Hit Ratio: 0.04284, Precision: 0.02455, Recall: 0.05949, NDCG: 0.0481
+2026-03-08 23:42:25,241 - TriSAU - INFO - Epoch: 99, Hit Ratio: 0.04276, Precision: 0.02451, Recall: 0.05944, NDCG: 0.04807
+2026-03-08 23:44:08,894 - TriSAU - INFO - Epoch: 100, Hit Ratio: 0.04282, Precision: 0.02454, Recall: 0.05949, NDCG: 0.04811
+2026-03-08 23:44:33,358 - TriSAU - INFO - ###Evaluation Results###
+2026-03-08 23:44:33,358 - TriSAU - INFO - ['Top 20\n', 'Hit Ratio:0.04297\n', 'Precision:0.02463\n', 'Recall:0.05978\n', 'NDCG:0.04819\n']

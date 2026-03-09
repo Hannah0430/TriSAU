@@ -1,0 +1,5 @@
+Top 20
+Hit Ratio:0.04297
+Precision:0.02463
+Recall:0.05978
+NDCG:0.04819
